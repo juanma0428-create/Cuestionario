@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cuestionario</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!--  BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- Sweetalert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body class="bg-dark text-light">
+
+    <div class="container mt-5" data-aos="fade-up">
+
+        <div class="card shadow-lg p-4 bg-secondary text-light">
+
+            <h2 class="text-center mb-3">🎮 PREGUNTAS DE VIDEOJUEGOS</h2>
+
+            <p class="text-center fs-5">
+                ⏱️ Tiempo restante:
+                <span id="tiempo" class="fw-bold">10</span> segundos
+            </p>
+
+            <!-- Pregunta -->
+            <h4 id="pregunta" class="text-center animate__animated mb-4"></h4>
+
+            <!-- Opciones -->
+            <form id="formOpciones">
+
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="respuesta" id="opcion0" value="0">
+                    <label class="form-check-label" for="opcion0" id="lbl0"></label>
+                </div>
+
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="respuesta" id="opcion1" value="1">
+                    <label class="form-check-label" for="opcion1" id="lbl1"></label>
+                </div>
+
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="radio" name="respuesta" id="opcion2" value="2">
+                    <label class="form-check-label" for="opcion2" id="lbl2"></label>
+                </div>
+
+            </form>
+
+            <!-- Mensaje correcto o incorrecto -->
+            <p id="mensaje" class="text-center fw-bold"></p>
+
+            <!-- Botones -->
+            <div class="d-flex justify-content-center gap-3 mt-3">
+
+                <button id="btnResponder" class="btn btn-success">
+                    ✅ Responder
+                </button>
+
+                <button id="btnSiguiente" class="btn btn-primary" disabled>
+                    ➡️ Siguiente
+                </button>
+
+            </div>
+
+            <!-- Resultado -->
+            <h4 id="resultado" class="text-center mt-4"></h4>
+
+            <!-- Reiniciar -->
+            <div class="text-center">
+                <button id="btnReiniciar" class="btn btn-warning mt-3" style="display:none;">
+                    🔄 Reiniciar
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="testscript.js"></script>
+
+</body>
+
+</html>
